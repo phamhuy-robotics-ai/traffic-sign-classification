@@ -1,20 +1,20 @@
 # Traffic Sign Classification (GTSRB)
 
-## 📌 Giới thiệu
+##  Giới thiệu
 Dự án nhận diện biển báo giao thông Đức (German Traffic Sign Recognition Benchmark - GTSRB) sử dụng Deep Learning với CNN (Convolutional Neural Network).
 
-## 🎯 Kết quả
+## Kết quả
 - **Test Accuracy: 96.7%** trên tập test GTSRB
 - **43 classes** biển báo giao thông
 
-## 🛠️ Công nghệ sử dụng
+## Công nghệ sử dụng
 - Python 3.10
 - TensorFlow / Keras
 - OpenCV (xử lý ảnh)
 - Tkinter (giao diện)
 - NumPy, Pandas, Scikit-learn
 
-## 📁 Cấu trúc dự án
+## Cấu trúc dự án
 ```
 traffic-sign-classification/
 ├── README.md                 # Tài liệu dự án
@@ -26,11 +26,10 @@ traffic-sign-classification/
 │   ├── camera_demo.py        # Demo real-time qua camera
 │   └── models/
 │       └── traffic_classifier.keras  # Model đã train
-└── docs/
-    └── (tài liệu thêm nếu có)
+
 ```
 
-## 🚀 Cách chạy dự án
+## Cách chạy dự án
 
 ### 1. Cài đặt thư viện
 ```bash
@@ -51,7 +50,7 @@ python source/camera_demo.py
 - Đưa biển báo vào khung giữa màn hình
 - Nhấn 'q' để thoát
 
-## 📊 Model Architecture
+## Model Architecture
 
 ```
 Input (30x30x3)
@@ -65,7 +64,7 @@ Flatten → Dense(256) → Dropout(0.5) → Dense(43, softmax)
 
 **Total Parameters: ~242,251**
 
-## 📋 Danh sách 43 classes biển báo
+## Danh sách 43 classes biển báo
 
 | Class | Tên biển báo |
 |-------|--------------|
@@ -83,7 +82,7 @@ Flatten → Dense(256) → Dropout(0.5) → Dense(43, softmax)
 | ... | ... |
 | 42 | End no passing veh > 3.5 tons |
 
-## 👤 Tác giả
+## Tác giả
 
 **Phạm Huy Robotics AI**
 
