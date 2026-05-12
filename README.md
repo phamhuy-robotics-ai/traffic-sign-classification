@@ -89,11 +89,11 @@ Flatten → Dense(256) → Dropout(0.5) → Dense(43, softmax)
 - GitHub: [@phamhuy-robotics-ai](https://github.com/phamhuy-robotics-ai)
 - Email: pduchuy1602@gmail.com
 
-## 📝 License
+## License
 
 MIT License - xem file [LICENSE](LICENSE)
 
-## 🙏 Cảm ơn
+## Cảm ơn
 
 - German Traffic Sign Recognition Benchmark (GTSRB)
 - Dataset từ Kaggle
